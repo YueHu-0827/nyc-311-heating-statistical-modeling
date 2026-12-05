@@ -13,13 +13,13 @@ An end-to-end statistical modeling pipeline analyzing **340,000+ NYC HPD Heat/Ho
 ## Visual Findings
 
 ### 1. Non-Linear Temperature Threshold (Negative Binomial GLM)
-![Temperature Effect](figures/01_temp_nonlinear_effect.png)
+![Temperature Effect](01_temp_nonlinear_effect.png)
 
 ### 2. Borough-Level Resolution Dynamics (Kaplan-Meier Survival Curves)
-![KM Curves](figures/02_km_survival_curves.png)
+![KM Curves](02_km_survival_curves.png)
 
 ### 3. Drivers of Resolution Speed (Cox Proportional Hazards Forest Plot)
-![Cox HR](figures/03_cox_hazard_ratios.png)
+![Cox HR](03_cox_hazard_ratios.png)
 
 ### 4. Out-of-Sample 72-Hour SLA Prediction (ROC Curve)
-![ROC Curve](figures/04_sla_roc_curve.png)
+![ROC Curve](04_sla_roc_curve.png)
